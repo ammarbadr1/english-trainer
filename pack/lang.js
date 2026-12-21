@@ -99,6 +99,11 @@ LANG.COMBO_ROWS=[
 ['oy','أوْي','oy','oy','ɔɪ','ay ow ee','boy|ولد|boy,toy|لعبة|toy,enjoy|يستمتع|to enjoy,joy|فرح|joy,soybean|فول الصويا|soybean,annoy|يزعج|to annoy,royal|ملكي|royal,cowboy|راعي بقر|cowboy'],
 ['ou','آوْ','ou','ow','aʊ','oo ee ay','house|بيت|house,out|خارج|out,mouse|فأرة|mouse,loud|عالٍ|loud,cloud|غيمة|cloud,mouth|فم|mouth,about|عن|about,round|مستدير|round'],
 ['igh','آي','igh','eye','aɪ','ay ee oy','night|ليل|night,light|ضوء|light,right|صحيح|right,high|عالٍ|high,fight|يتشاجر|to fight,bright|ساطع|bright,flight|رحلة جوية|flight,might|ربما|might'],
+['ea','إي طويلة','ea','ee','iː','oo ay ou','tea|شاي|tea,eat|يأكل|to eat,read|يقرأ|to read,clean|نظيف|clean,please|من فضلك|please,teach|يعلّم|to teach,meat|لحم|meat,beach|شاطئ|beach'],
+['ai','إيْ','ai','ay','eɪ','ee oa oo','rain|مطر|rain,train|قطار|train,wait|ينتظر|to wait,paint|يرسم بالألوان|to paint,mail|بريد|mail,email|بريد إلكتروني|email,nail|مسمار|nail,rainbow|قوس قزح|rainbow'],
+['oa','أوْ','oa','oh','oʊ','ou ai ee','boat|قارب|boat,coat|معطف|coat,road|طريق|road,soap|صابون|soap,goal|هدف|goal,toast|خبز محمّص|toast,coast|ساحل|coast,soak|ينقع|to soak'],
+['ar','آر','ar','ar','ɑːr','or ay oo','car|سيارة|car,park|حديقة عامة|park,star|نجمة|star,arm|ذراع|arm,farm|مزرعة|farm,dark|مظلم|dark,market|سوق|market,start|يبدأ|to start'],
+['or','أور','or','or','ɔːr','ar ou ee','for|من أجل|for,north|شمال|north,sport|رياضة|sport,horse|حصان|horse,corner|زاوية|corner,storm|عاصفة|storm,morning|صباح|morning,fork|شوكة|fork'],
 ['wh','و','wh','wuh','w','th ph ch','what|ماذا|what,when|متى|when,where|أين|where,why|لماذا|why,white|أبيض|white,wheel|عجلة|wheel,which|أيّ|which,wheat|قمح|wheat'],
 ['kn','ن، وk لا تُلفظ','kn','nnn','n','ck ng wh','know|يعرف|to know,knife|سكين|knife,knee|ركبة|knee,knock|يطرق|to knock,knight|فارس|knight,kneel|يركع|to kneel,knit|يحيك|to knit,knot|عقدة|knot'],
 ];

@@ -312,4 +312,47 @@ const LISTEN=[
  words:[{de:'wait for',ar:'ينتظر'},{de:'repair',ar:'يصلح'},{de:'yard',ar:'فناء البيت'},{de:'grandpa',ar:'جدّ'}]}
 ];
 D.COURSE.A1.forEach((x,i)=>{x.listen=LISTEN[i]});
+
+/* ---------- البداية: الضمائر — before unit 1, after the alphabet (not a path unit: D.COURSE_START) ---------- */
+const PRON='أكملي بالضمير المناسب';
+D.COURSE_START=D.COURSE_START||{};
+D.COURSE_START.A1=[
+{id:'a1-0',grammar:'Personal pronouns: I, you, he, she, it, we, they',minutes:12,
+ title_de:'Who Is Who?',title_ar:'من هو؟ ومن هي؟',
+ context_ar:'قبل أول درس في الدورة. Rana ترافق Maya إلى المدرسة، ومعها كلبها Coco. هناك تلتقيان بـ Diego.',
+ goals_ar:['أن تعرفي الضمائر I وyou وhe وshe وit وwe وthey.','أن تضعي الضمير مكان الاسم: بدل Diego نقول he، وبدل Rana نقول she.','أن تستعملي it للأشياء والحيوانات.'],
+ text:[{s:'Rana',g:'f',de:'We are here, Maya! This is the school.'},{s:'Maya',g:'f',de:'It is big! Who is that man? Is he a teacher?'},
+  {s:'Diego',g:'m',de:'Hello! No, I am a student. I am Diego. And you?'},{s:'Maya',g:'f',de:'I am Maya, and this is Rana. She is my friend.'},
+  {s:'Diego',g:'m',de:'Hi, Rana! Are you a student, too?'},{s:'Rana',g:'f',de:'No, I am not. I am only here with Maya. And this is my dog, Coco.'},
+  {s:'Diego',g:'m',de:'Oh, it is very small! And who are they?'},{s:'Maya',g:'f',de:'They are Lin and Tom. They are in our class.'},
+  {s:'Diego',g:'m',de:'Great! We are all new here.'}],
+ questions:[Q('Who is Rana?','من هي Rana؟',['Maya\'s friend','a teacher','Diego\'s sister'],0),
+  TF('Diego is a teacher.','Diego معلّم.',false,'Diego يقول: I am a student.'),
+  Q('Who is Coco?','من هو Coco؟',['Rana\'s dog','a student','Maya\'s brother'],0),
+  TF('Lin and Tom are in Maya\'s class.','Lin وTom في صف Maya.',true),
+  Q('What is big?','ما الشيء الكبير؟',['the school','the dog','the class'],0)],
+ chunks:[{de:'We are here!',ar:'وصلنا!'},{de:'Who is that man?',ar:'من ذلك الرجل؟'},{de:'I am Diego.',ar:'أنا Diego.'},{de:'And you?',ar:'وأنت؟'},
+  {de:'She is my friend.',ar:'هي صديقتي.'},{de:'Are you a student, too?',ar:'هل أنت طالب أيضاً؟'},{de:'It is very small!',ar:'إنه صغير جداً!'},{de:'Who are they?',ar:'من هم؟'}],
+ grammar_box:{intro_ar:'في الحوار: «Is he a teacher?» عن Diego، و«She is my friend» عن Rana، و«It is big» عن المدرسة. الضمير يأخذ مكان الاسم حتى لا نكرّره.',
+  head:['بالعربية','Pronoun','be'],firstAr:true,
+  rows:[['أنا','[[I]]','am'],['أنت / أنتِ / أنتم / حضرتك','[[you]]','are'],['هو','[[he]]','is'],['هي','[[she]]','is'],['هو / هي (شيء أو حيوان)','[[it]]','is'],['نحن','[[we]]','are'],['هم / هنّ / هي (للجمع)','[[they]]','are']],
+  rules_ar:['الضمير I يُكتب بحرف كبير دائماً، حتى في وسط الجملة.','you واحدة للجميع: رجل أو امرأة، شخص أو أكثر، صديق أو شخص غريب.','he للرجل وshe للمرأة، وit للأشياء: the school ← it.','they لأكثر من شخص، ولأكثر من شيء أيضاً: the books ← they.','في الإنجليزية لا نحذف الضمير: نقول It is big، ولا نقول Is big.'],
+  examples:[{de:'This is Diego. [[He]] is a student.',ar:'هذا Diego. هو طالب.'},{de:'The school is new. [[It]] is big.',ar:'المدرسة جديدة. هي كبيرة.'},{de:'Where are the books? [[They]] are here.',ar:'أين الكتب؟ هي هنا.'}]},
+ exercises:[G(PRON,'This is Diego. ___ is a student.','He','','Diego رجل، ونتكلّم عنه.'),G(PRON,'This is Rana. ___ is Maya\'s friend.','She','','Rana امرأة، ونتكلّم عنها.'),
+  G(PRON,'The school is new. ___ is big.','It','','المدرسة شيء، وليست شخصاً.'),M(CH,'Maya and I are friends. ___ are happy.',['We','They','You'],0,'أنا + شخص آخر.'),
+  M(CH,'Lin and Tom are in the class. ___ are new.',['They','We','He'],0,'شخصان، ونتكلّم عنهما.'),G(PRON,'Hello, Diego! Are ___ a student?','you','','الكلام موجّه إلى Diego.'),
+  M('كيف نقول: «الكتاب جديد. إنه جيد.»؟','The book is new. ___',['It is good.','He is good.','Is good.'],0,'الكتاب شيء، والجملة تحتاج ضميراً.')],
+ write:{situation_ar:'عندكِ صورة لكِ مع أشخاص تعرفينهم. اكتبي 4 جمل قصيرة عن الصورة.',situation_de:'A photo: Who is who?',points_de:['This is me. I am …','This is … He is … / She is …','They are …','We are …']},
+ talk:{task_ar:'في الاستراحة يسألكِ Sam عن الأشخاص في الصف. أجيبي بجمل قصيرة فيها he وshe وwe وthey.',role_de:'You are Sam, a new student. It is the break in the English class. Ask the learner about people in the class: Who is that? Is he new, too? Is she the teacher? Are they your friends? Speak very simply (A1), only short sentences with am, is, are.',focus_de:'Watch for the right pronoun (I, you, he, she, it, we, they), especially a missing "it" and "it" for things.'},
+ test:[G(PRON,'Ms. Carter is nice. ___ is a teacher.','She','','Ms. Carter امرأة.'),G(PRON,'My brother is a cook. ___ is from Jordan.','He','','brother رجل.'),
+  G(PRON,'I have a new phone. ___ is black.','It','','الهاتف شيء.'),M(CH,'The apples are on the table. ___ are red.',['They','It','She'],0,'أكثر من شيء.'),M(CH,'Rana and I are here. ___ are friends.',['We','They','You'],0,'أنا + شخص آخر.')],
+ listen:{kind:'dialog',title_ar:'صورة عائلة Diego',
+  lines:[L('Diego','m','Look, Maya! This is my family in Mexico.'),L('Maya','f','Oh, nice! Who is the woman? Is she your sister?'),L('Diego','m','No, she is my mother. Her name is Carmen.'),L('Maya','f','And the man? Is he your father?'),
+   L('Diego','m','No, he is my brother Luis. He is a bus driver.'),L('Maya','f','And who are the children?'),L('Diego','m','They are Ana and Leo. They are four and six.'),L('Maya','f','The house is beautiful!'),
+   L('Diego','m','Yes, it is old, but it is very nice.'),L('Maya','f','Are you all in Mexico?'),L('Diego','m','No. My sister Rosa and I are here. We are in Chicago.')],
+  translation_ar:'Diego: انظري يا Maya! هذه عائلتي في المكسيك. — Maya: جميل! من المرأة؟ هل هي أختك؟ — Diego: لا، هي أمي. اسمها Carmen. — Maya: والرجل؟ هل هو أبوك؟ — Diego: لا، هو أخي Luis. هو سائق حافلة. — Maya: ومن الأطفال؟ — Diego: هما Ana وLeo. عمرهما أربع سنوات وست سنوات. — Maya: البيت جميل! — Diego: نعم، هو قديم، لكنه جميل جداً. — Maya: هل أنتم جميعاً في المكسيك؟ — Diego: لا. أختي Rosa وأنا هنا. نحن في شيكاغو.',
+  questions:[Q('Who is Carmen?','من هي Carmen؟',['Diego\'s mother','Diego\'s sister','Maya\'s friend'],0,'«she is my mother»'),Q('What is Luis\'s job?','ما مهنة Luis؟',['He is a bus driver.','He is a cook.','He is a teacher.'],0,'«He is a bus driver.»'),
+   TF('Ana and Leo are children.','Ana وLeo طفلان.',true,'«They are four and six.»'),TF('Rosa is in Mexico.','Rosa في المكسيك.',false,'Rosa وDiego في شيكاغو: «We are in Chicago.»')],
+  words:[{de:'family',ar:'عائلة'},{de:'mother',ar:'أم'},{de:'brother',ar:'أخ'},{de:'children',ar:'أطفال'}]}}
+];
 })();
