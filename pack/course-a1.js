@@ -344,7 +344,7 @@ D.COURSE_START.A1=[
   M('كيف نقول: «الكتاب جديد. إنه جيد.»؟','The book is new. ___',['It is good.','He is good.','Is good.'],0,'الكتاب شيء، والجملة تحتاج ضميراً.')],
  write:{situation_ar:'عندكِ صورة لكِ مع أشخاص تعرفينهم. اكتبي 4 جمل قصيرة عن الصورة.',situation_de:'A photo: Who is who?',points_de:['This is me. I am …','This is … He is … / She is …','They are …','We are …']},
  talk:{task_ar:'في الاستراحة يسألكِ Sam عن الأشخاص في الصف. أجيبي بجمل قصيرة فيها he وshe وwe وthey.',role_de:'You are Sam, a new student. It is the break in the English class. Ask the learner about people in the class: Who is that? Is he new, too? Is she the teacher? Are they your friends? Speak very simply (A1), only short sentences with am, is, are.',focus_de:'Watch for the right pronoun (I, you, he, she, it, we, they), especially a missing "it" and "it" for things.'},
- test:[G(PRON,'Ms. Carter is nice. ___ is a teacher.','She','','Ms. Carter امرأة.'),G(PRON,'My brother is a cook. ___ is from Jordan.','He','','brother رجل.'),
+ test:[G(PRON,'Ms. Carter is nice. ___ is a teacher.','She','','Ms. Carter امرأة.'),G(PRON,'My brother is a cook. ___ is from Jordan.','He','','الأخ رجل.'),
   G(PRON,'I have a new phone. ___ is black.','It','','الهاتف شيء.'),M(CH,'The apples are on the table. ___ are red.',['They','It','She'],0,'أكثر من شيء.'),M(CH,'Rana and I are here. ___ are friends.',['We','They','You'],0,'أنا + شخص آخر.')],
  listen:{kind:'dialog',title_ar:'صورة عائلة Diego',
   lines:[L('Diego','m','Look, Maya! This is my family in Mexico.'),L('Maya','f','Oh, nice! Who is the woman? Is she your sister?'),L('Diego','m','No, she is my mother. Her name is Carmen.'),L('Maya','f','And the man? Is he your father?'),

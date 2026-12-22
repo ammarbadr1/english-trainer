@@ -14,8 +14,7 @@ concurrency:
   group: build
   cancel-in-progress: false
 env:
-  # Until the engine changes for English are on main, this must stay the branch that has them.
-  ENGINE_REF: engine-english
+  ENGINE_REF: main
 jobs:
   build:
     runs-on: ubuntu-latest
