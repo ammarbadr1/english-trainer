@@ -317,7 +317,7 @@ D.COURSE.A1.forEach((x,i)=>{x.listen=LISTEN[i]});
 const PRON='أكملي بالضمير المناسب';
 D.COURSE_START=D.COURSE_START||{};
 D.COURSE_START.A1=[
-{id:'a1-0',grammar:'Personal pronouns: I, you, he, she, it, we, they',minutes:12,
+{id:'a1-0',grammar:'Personal pronouns (I, you, he, she, it, we, they)',minutes:12,
  title_de:'Who Is Who?',title_ar:'من هو؟ ومن هي؟',
  context_ar:'قبل أول درس في الدورة. Rana ترافق Maya إلى المدرسة، ومعها كلبها Coco. هناك تلتقيان بـ Diego.',
  goals_ar:['أن تعرفي الضمائر I وyou وhe وshe وit وwe وthey.','أن تضعي الضمير مكان الاسم: بدل Diego نقول he، وبدل Rana نقول she.','أن تستعملي it للأشياء والحيوانات.'],

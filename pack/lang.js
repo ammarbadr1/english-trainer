@@ -18,7 +18,7 @@ const EN=[[' (like DTZ)',''],[', or DTZ exam practice',''],[', or the DTZ exam',
 const LANG=Object.assign(window.LANG,{
   code:'en',bcp:'en-US',voiceRe:/^en/i,name:'English',greeting:'Hello! How are you today?',
   /* store and col must never change once the app is published. version: raise it with every release of this pack */
-  app:{id:'english-trainer',title:'مدرّبتك للإنجليزية',tagline:'Learn English',store:'en',col:'en_',shareFile:'english-lesson.jpg',repo:'ammarbadr1/english-trainer',site:'https://ammarbadr1.github.io/english-trainer/',version:1,
+  app:{id:'english-trainer',title:'مدرّبتك للإنجليزية',tagline:'Learn English',store:'en',col:'en_',shareFile:'english-lesson.jpg',repo:'ammarbadr1/english-trainer',site:'https://ammarbadr1.github.io/english-trainer/',version:2,
     index:{description:'مدرّب إنجليزية بواجهة عربية: دروس ومحادثة مكتوبة وصوتية، تصحيح الأخطاء، بطاقات مراجعة، وتدريب على النطق.',tag:'Speak English',writePlaceholder:'Write here in English …',graphPlaceholder:'bank, light, nice …',wordPlaceholder:'appointment',themeColor:'#ffcc00'}},
   /* exam: IELTS comes later; bridge and dictionary have no English data yet */
   has:{exam:false,bridge:false,alphabet:true,pronlab:true,stories:true,dictionary:false},
@@ -207,7 +207,7 @@ LANG.READ_SHAPE={email:'an email or letter (e.g. from a landlord, school, employ
 LANG.WRITE_SHAPE={email:'a semi-formal or formal email (e.g. to a landlord, teacher, doctor’s office or colleague) with 4 points to cover',sms:'a short private message to a friend or neighbor with 3 points to cover',describe:'a short text about a day or an experience with 3–4 guiding questions',opinion:'an opinion text on one question with 3 points (opinion, reasons, example)'};
 LANG.WORLDS=[
  {id:'newyork',t:'أسبوعي الأول في نيويورك',de:'New in New York',d:'وصلتِ للتو إلى نيويورك: شقة جديدة، وجيران غرباء، ومفتاح ضائع.',c:['#ffcc00','#151515'],p:'The main character has just moved to New York. First week: lost keys, new neighbors, the subway, first friendships. Everyday adventures with humor and warmth.'},
- {id:'mystery',t:'لغز في المقهى',de:'Mystery at the Café',d:'يختفي خاتم ثمين من مقهى صغير في بوسطن، وأنتِ الشاهدة الوحيدة.',c:['#2b2d42','#f2c14e'],p:'A valuable ring disappears from a small café in Boston. The main character was there and helps Detective Morgan solve the case. Witnesses contradict each other – whoever listens carefully finds the truth. Exciting, but not violent.'},
+ {id:'mystery',t:'لغز في المقهى',de:'Mystery at the Café',d:'يختفي خاتم ثمين من مقهى صغير في بوسطن، ووحدكِ رأيتِ ما حدث.',c:['#2b2d42','#f2c14e'],p:'A valuable ring disappears from a small café in Boston. The main character was there and helps Detective Morgan solve the case. Witnesses contradict each other – whoever listens carefully finds the truth. Exciting, but not violent.'},
  {id:'job',t:'الوظيفة المنتظرة',de:'The Dream Job',d:'إعلان وظيفة، ثم مقابلة، ثم أول يوم عمل. قراراتكِ تصنع مسيرتكِ.',c:['#1f7a4d','#ffffff'],p:'The main character finds a job ad that fits their profession and goals, applies, has an interview and lives through the first days at work with colleagues, a strict manager and one helpful coworker.'},
  {id:'roadtrip',t:'رحلة إلى الساحل',de:'Road Trip to the Coast',d:'سيارة تتعطّل، وفندق محجوز بالخطأ، ورفيق سفر غريب الأطوار.',c:['#1d5fa8','#e8f1fb'],p:'A road trip along the California coast: a car problem, a mix-up with the hotel booking, a walk on the beach at low tide, and an odd but lovable travel companion named Mr. Peterson.'},
  {id:'fairytale',t:'حكاية من الغابة',de:'The Forest Tale',d:'غابة سحرية، وحيوانات تتكلّم، وساعة مسحورة.',c:['#3d5a3a','#f4e9d8'],p:'A fairy tale in an old forest: talking animals (a clever fox, a nervous owl), an old clockmaker and an enchanted clock that has stopped time in the village. Fairy-tale tone, but clear language.'},
@@ -234,7 +234,7 @@ LANG.re={
 
 /* ---------- this pack's own Arabic texts for the English interface: {Arabic:[English]} ---------- */
 (()=>{const LANG=window.LANG;LANG.i18n={
-'مدرّبتك للإنجليزية':['Your English coach'],
+'مدرّبتك للإنجليزية':['English coach'],
 'اضغطي على أي حرف لتسمعي اسمه. الأبجدية الإنجليزية 26 حرفاً.':['Tap any letter to hear its name. The English alphabet has 26 letters.'],
 'بحرف كبير نكتب أسماء الأشخاص والبلدان والأيام، وكلمة I دائماً:':['Names of people, countries and days start with a capital letter, and I is always a capital:'],
 'الولايات المتحدة':['the United States'],'المملكة المتحدة':['the United Kingdom'],'بطاقة هوية':['ID card'],'صرّاف آلي':['cash machine'],'تلفاز':['television'],'رقم سري':['secret number'],
@@ -262,7 +262,7 @@ LANG.re={
 'حروف لا تُلفظ':['Silent letters'],'لا تلفظي k في know، ولا w في write، ولا b في climb، ولا l في walk.':['Do not pronounce the k in know, the w in write, the b in climb or the l in walk.'],
 'الحركة الخفيفة':['The weak vowel'],'المقاطع غير المنبورة خفيفة وقصيرة: about تبدأ بـ «أَ» خفيفة جداً، وteacher تنتهي بها.':['Unstressed syllables are weak and short: about starts with a very weak vowel, and teacher ends with it.'],
 'أسبوعي الأول في نيويورك':['My first week in New York'],'وصلتِ للتو إلى نيويورك: شقة جديدة، وجيران غرباء، ومفتاح ضائع.':['You have just arrived in New York: a new apartment, strange neighbours and a lost key.'],
-'يختفي خاتم ثمين من مقهى صغير في بوسطن، وأنتِ الشاهدة الوحيدة.':['A precious ring disappears from a small café in Boston, and you are the only witness.'],
+'يختفي خاتم ثمين من مقهى صغير في بوسطن، ووحدكِ رأيتِ ما حدث.':['A precious ring disappears from a small café in Boston, and you are the only witness.'],
 'رحلة إلى الساحل':['A trip to the coast'],'سيارة تتعطّل، وفندق محجوز بالخطأ، ورفيق سفر غريب الأطوار.':['A car breaks down, a hotel is booked by mistake, and your travel companion is a strange character.'],
 'حكاية من الغابة':['A tale from the forest'],'غابة سحرية، وحيوانات تتكلّم، وساعة مسحورة.':['A magic forest, talking animals and an enchanted clock.'],
 'أربعة أشخاص ومطبخ واحد وجدول تنظيف لا يحترمه أحد.':['Four people, one kitchen and a cleaning schedule nobody respects.'],

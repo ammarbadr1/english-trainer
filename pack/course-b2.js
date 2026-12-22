@@ -13,7 +13,7 @@ const Q=(q_de,q_ar,o,a,ex)=>{const r=rot(o,a,q_de);return{type:'mc',q_de,q_ar,op
 const TF=(q_de,q_ar,answer,ex)=>({type:'tf',q_de,q_ar,answer,explain_ar:ex||''});
 const L=(speaker,gender,de)=>({speaker,gender,de});
 D.COURSE=D.COURSE||{};
-const CON='أكملي الجملة الشرطية',CH='اختاري الإجابة الصحيحة',REP='انقلي الكلام',PAS='أكملي بصيغة المبني للمجهول',PP='أكملي بالماضي التام أو البسيط',DED='أكملي بصيغة الاستنتاج',FUT='أكملي بصيغة المستقبل المناسبة',LNK='أكملي بأداة ربط مناسبة',PHR='أكملي بحرف مناسب (up, off, out …)';
+const CON='أكملي الجملة الشرطية',CH='اختاري الإجابة الصحيحة',REP='حوّلي إلى كلام منقول',PAS='أكملي بصيغة المبني للمجهول',PP='أكملي بالماضي التام أو البسيط',DED='أكملي بصيغة الاستنتاج',FUT='أكملي بصيغة المستقبل المناسبة',LNK='أكملي بأداة ربط مناسبة',PHR='أكملي بحرف مناسب (up, off, out …)';
 
 D.COURSE.B2=[
 {id:'b2-1',grammar:'Third conditional and mixed conditionals',minutes:15,
@@ -100,7 +100,7 @@ D.COURSE.B2=[
   M(CH,'I ___ a better job last month.',['was offered','have offered','was offering'],0,'شخص ما عرض العمل عليّ.'),M(CH,'Dogs ___ on a leash in this park.',['must be kept','must kept','must be keep'],0,'be ثم التصريف الثالث.'),
   G(PAS,'Two people have ___ in the accident.','been hurt/been injured','hurt','المضارع التام، المبني للمجهول.')],
  write:{situation_ar:'مدينتكِ تريد أن تغلق المكتبة في حيّكِ. اكتبي رسالة إلى المجلس البلدي.',situation_de:'Your city wants to close the library in your neighborhood. Write a letter to the city council.',points_de:['What have you heard, and what has already been decided?','Why should the library not be closed?','What could be done instead?','What do you expect from the council?']},
- talk:{task_ar:'اجتماع في الحي: المدينة تريد أن تبني مرآباً مكان الملعب. دافعي عن رأيكِ.',role_de:'You are Mr. Finch, who speaks for the city. A playground is going to be replaced by a parking garage. Explain what has been decided and why, defend the plan, but be open to good suggestions. Ask: What should be done instead? Who should be asked? How could it be paid for? Level B2.',focus_de:'Watch for modal + be + past participle, has/have been + past participle, and being for things in progress.'},
+ talk:{task_ar:'اجتماع في الحي: المدينة تريد أن تبني مرآباً مكان الملعب. اشرحي رأيك بحجج واضحة.',role_de:'You are Mr. Finch, who speaks for the city. A playground is going to be replaced by a parking garage. Explain what has been decided and why, defend the plan, but be open to good suggestions. Ask: What should be done instead? Who should be asked? How could it be paid for? Level B2.',focus_de:'Watch for modal + be + past participle, has/have been + past participle, and being for things in progress.'},
  test:[G(PAS,'The meeting had to ___ because of the storm.','be canceled/be cancelled/be postponed','cancel'),M(CH,'Your application ___. You will hear from us soon.',['has been received','has received','is been received'],0),G(PAS,'This wall can\'t ___. It holds up the roof.','be removed/be moved/be taken down','remove'),M(CH,'A new hospital ___ next to the river right now.',['is being built','is building','has built'],0),G(PAS,'Have all the guests ___ yet?','been invited/been informed','invite')]},
 
 {id:'b2-4',grammar:'Past perfect',minutes:15,
@@ -135,7 +135,7 @@ D.COURSE.B2=[
 {id:'b2-5',grammar:'Modals of deduction: must have, can\'t have',minutes:15,
  title_de:'Who Took the Money?',title_ar:'من أخذ المال؟',
  context_ar:'صندوق التبرّعات في العيادة فارغ. جُمع فيه 340 دولاراً لغرفة الأطفال. Maya وBen وJoan يلعبون دور المحقّقين.',
- goals_ar:['أن تستنتجي ما حدث من الأدلة.','أن تعبّري عن درجات اليقين حول الماضي.','أن تعترضي على استنتاج وتقدّمي دليلاً.'],
+ goals_ar:['أن تستنتجي ما حدث من الأدلة.','أن تعبّري عن درجات اليقين حول الماضي.','أن تناقشي استنتاجاً وتذكري دليلاً.'],
  text:[{s:'Ben',g:'m',de:'The box was full yesterday at five. So somebody must have taken the money last night.'},{s:'Joan',g:'f',de:'It can\'t have been a burglar. The door was locked, and the computers are still here.'},
   {s:'Maya',g:'f',de:'The cleaner might have seen something. She was here until eight.'},{s:'Ben',g:'m',de:'Or she might have taken it.'},
   {s:'Maya',g:'f',de:'Ben! She found my wallet last week and brought it to my home. She can\'t have done it.'},{s:'Joan',g:'f',de:'What about Carlos? He could have come back for his jacket.'},
@@ -164,7 +164,7 @@ D.COURSE.B2=[
 {id:'b2-6',grammar:'Future continuous and future perfect',minutes:15,
  title_de:'Ten Years from Now',title_ar:'بعد عشر سنوات من الآن',
  context_ar:'حفل وداع دورة الإنجليزية. Ms. Carter تطلب من الجميع أن يتخيّلوا أنفسهم بعد عشر سنوات.',
- goals_ar:['أن تتحدّثي عمّا سيكون جارياً في وقت معيّن من المستقبل.','أن تتحدّثي عمّا سيكون قد اكتمل حتى ذلك الوقت.','أن تتناقشي في خططكِ البعيدة.'],
+ goals_ar:['أن تتحدّثي عمّا سيكون جارياً في وقت معيّن من المستقبل.','أن تتحدّثي عمّا سيكون قد اكتمل حتى ذلك الوقت.','أن تتحدّثي عن خططكِ البعيدة.'],
  text:[{s:'Ms. Carter',g:'f',de:'Last question of the course: What will you be doing ten years from now?'},{s:'Lin',g:'f',de:'I\'ll be working in a lab in Shanghai. And I will have finished my PhD, I hope!'},
   {s:'Diego',g:'m',de:'By then, I\'ll have opened my third restaurant. My sister will be doing the accounting, and I\'ll be sleeping until noon.'},{s:'Ms. Carter',g:'f',de:'Until noon? With three restaurants?'},
   {s:'Diego',g:'m',de:'OK, until seven. What about you, Maya?'},{s:'Maya',g:'f',de:'By that time, I will have lived in Chicago for thirteen years. I\'ll probably be running the new clinic. And my niece Sara will be studying here!'},
@@ -193,7 +193,7 @@ D.COURSE.B2=[
 {id:'b2-7',grammar:'Linking words of contrast and result',minutes:15,
  title_de:'Paper or Screen?',title_ar:'ورق أم شاشة؟',
  context_ar:'العيادة تريد أن تلغي الورق تماماً. Maya وJoan مختلفتان، وDr. Hayes تستمع إلى حجج الطرفين.',
- goals_ar:['أن تقابلي بين رأيين.','أن تستعملي although وdespite وhowever بالتركيب الصحيح.','أن تعبّري عن النتيجة بـ therefore وas a result وso … that.'],
+ goals_ar:['أن تقارني بين رأيين.','أن تستعملي although وdespite وhowever بالتركيب الصحيح.','أن تعبّري عن النتيجة بـ therefore وas a result وso … that.'],
  text:[{s:'Dr. Hayes',g:'f',de:'I\'d like to hear both sides before I decide. Maya, you\'re in favor of a paperless clinic?'},{s:'Maya',g:'f',de:'Yes. Last month, a file was lost for two days. As a result, a child got his medicine too late. Fortunately, nothing happened.'},
   {s:'Joan',g:'f',de:'That\'s true. However, in April the computers were down for a whole morning, whereas my paper files have never crashed.'},{s:'Maya',g:'f',de:'Although the system isn\'t perfect, it saves each nurse an hour a day.'},
   {s:'Joan',g:'f',de:'In theory! Despite all the training, half the team still prints everything out.'},{s:'Maya',g:'f',de:'Because the training was so short that nobody remembered it. Therefore we need better training, not more paper.'},
@@ -214,7 +214,7 @@ D.COURSE.B2=[
  exercises:[G(LNK,'___ it was raining, we had a wonderful day.','Although/Though/Even though/While','','بعد الفراغ جملة كاملة، والمعنى «رغم أن».'),G(LNK,'___ the bad weather, we had a wonderful day.','Despite','','كلمة واحدة، وبعدها اسم.'),
   M(CH,'The hotel was expensive. ___, the service was awful.',['However','Although','Despite'],0,'تبدأ جملة جديدة وبعدها فاصلة.'),M(CH,'Although he is rich, ___.',['he lives in a tiny flat','but he lives in a tiny flat','however he lives in a tiny flat'],0,'أداة واحدة تكفي.'),
   G(LNK,'The soup was ___ hot that I burned my tongue.','so','','قبل الصفة، وبعدها that.'),M(CH,'She passed the exam in spite of ___ hardly any time to study.',['having','she had','have'],0,'بعد حرف الجر.'),
-  G(LNK,'My sister loves the mountains, ___ I prefer the sea.','whereas/while/but','','مقابلة بين شخصين.')],
+  G(LNK,'My sister loves the mountains, ___ I prefer the sea.','whereas/while/but/though/although/and','','مقابلة بين شخصين.')],
  write:{situation_ar:'اكتبي مقالاً قصيراً: هل ينبغي منع الهواتف في المدارس؟ اعرضي الرأيين.',situation_de:'Should phones be banned in schools? Write a short essay that presents both sides.',points_de:['Introduce the topic.','Arguments in favor (with an example)','Arguments against (however, whereas, although)','Your conclusion (therefore)']},
  talk:{task_ar:'ناقشي Carl: هل الحياة في المدينة أفضل أم في الريف؟',role_de:'You are Carl. You have moved from a big city to a village and love it. Discuss with the learner whether life in the city or in the country is better. Give reasons with although, despite, however; accept good arguments ("That\'s a fair point"); ask for examples. Find a compromise at the end. Level B2.',focus_de:'Watch for although + clause, despite + noun / -ing, however at the start of a new sentence, and so … that.'},
  test:[G(LNK,'In ___ of his age, he runs five miles a day.','spite',''),M(CH,'___ she speaks perfect French, she has never been to France.',['Although','Despite','However'],0),G(LNK,'The box was ___ heavy that nobody could lift it.','so',''),M(CH,'Sales fell by 40 percent. ___, two stores had to close.',['As a result','Whereas','Even though'],0),G(LNK,'Despite ___ tired, she stayed until the end.','being','be')]},
@@ -222,7 +222,7 @@ D.COURSE.B2=[
 {id:'b2-8',grammar:'Phrasal verbs',minutes:15,
  title_de:'Don\'t Give Up Now',title_ar:'لا تستسلم الآن',
  context_ar:'بعد شهور من العمل يفكّر Diego في بيع العربة. Maya تتّصل به في وقت متأخّر.',
- goals_ar:['أن تفهمي أفعالاً مركّبة شائعة من السياق.','أن تعرفي أين يوضع الضمير: turn it down.','أن تشجّعي شخصاً يمرّ بوقت صعب.'],
+ goals_ar:['أن تفهمي أفعالاً مركّبة شائعة من السياق.','أن تعرفي أين يوضع الضمير: turn it down.','أن تجدي كلمات تشجّع شخصاً يمرّ بوقت صعب.'],
  text:[{s:'Maya',g:'f',de:'Rosa says you want to sell the truck. What\'s going on?'},{s:'Diego',g:'m',de:'I\'ve run out of money, Maya. And yesterday the cook I had hired didn\'t show up. Again.'},
   {s:'Maya',g:'f',de:'So you\'re going to give up? After everything you\'ve put into it?'},{s:'Diego',g:'m',de:'Ms. Brooks has offered me my old job back. I\'d be stupid to turn it down.'},
   {s:'Maya',g:'f',de:'Maybe. But think it over first. What about the city festival? I thought you\'d been looking forward to it for months.'},{s:'Diego',g:'m',de:'They\'ve put it off until August. I can\'t hold on that long.'},
