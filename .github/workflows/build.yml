@@ -41,14 +41,14 @@ jobs:
           name: site
           path: site
           retention-days: 7
-      - if: vars.PUBLISH == 'true'
+      - if: ${{ !github.event.repository.private }}
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
-  # Off until the owner decides to publish: set the repository variable PUBLISH to true.
+  # Publishes once the repository is public (free GitHub Pages needs that) and Pages is set to «GitHub Actions».
   publish:
     needs: build
-    if: vars.PUBLISH == 'true'
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     permissions:
       pages: write

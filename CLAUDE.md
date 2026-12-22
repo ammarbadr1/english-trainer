@@ -24,4 +24,4 @@ With deutsch-trainer cloned next to this folder:
     node ../deutsch-trainer/tools/build-app.mjs . /tmp/site     # the folder must be empty
     (cd /tmp/site && python3 -m http.server)
 
-Publishing is off until the repository variable `PUBLISH` is `true`.
+Every push to `main` publishes the website, once the repository is public and its Pages source is «GitHub Actions».
