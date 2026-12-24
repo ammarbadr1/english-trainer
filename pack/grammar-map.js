@@ -40,7 +40,7 @@ U('modals-possibility','B1',7,'!can','','modals-deduction');
 U('conditional-3','B2',0,'!conditional-2 !present-perfect:participle.forms','','inversion');
 U('reported-speech','B2',1,'!past-irregular !present-perfect','','formal-structures');
 U('passive-advanced','B2',2,'!passive !present-perfect','','hedging');
-U('past-perfect','B2',3,'!perfect-or-past','conditional-3','inversion');
+U('past-perfect','B2',3,'!present-perfect:participle.forms !past-irregular:past.irregular','conditional-3 perfect-or-past','inversion');
 U('modals-deduction','B2',4,'!modals-possibility !present-perfect:participle.forms','','hedging');
 U('future-advanced','B2',5,'!future !present-perfect');
 U('linking-contrast','B2',6,'relative-clauses','','cohesion');

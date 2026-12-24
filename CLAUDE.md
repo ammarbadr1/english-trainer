@@ -9,7 +9,7 @@ English twin of `ammarbadr1/deutsch-trainer`. This repository holds the English 
 - `pack/lang.js`: settings, syllabus, topics, sounds. `pack/prompts.js`: texts for Gemini. `course-<level>.js`: lessons.
   `bank-<level>.js`: practice texts. `placement-bank.js`, `pron-bank.js`: level test, pronunciation sentences.
 - `grammar-map.js`, `grammar-kit.js`, `grammar-<level>.js`: lessons of the Grammar Learning Engine (`docs/grammar-engine.md` there).
-  Units without one keep their old grammar cards. First lesson: b1-1.
+  Units without one keep their old grammar cards. All 48 units (A1–C2) have one.
 - «de» in a field name (`title_de`, `q_de`) means «the language taught»: here it holds English.
 - **Content**: written for English, never translated from the German course. American English; British forms only as a
   short note. Follow `docs/course-guide.md` in deutsch-trainer. Comprehension questions in English, explanations in Arabic.

@@ -18,7 +18,7 @@ const EN=[[' (like DTZ)',''],[', or DTZ exam practice',''],[', or the DTZ exam',
 const LANG=Object.assign(window.LANG,{
   code:'en',bcp:'en-US',voiceRe:/^en/i,name:'English',greeting:'Hello! How are you today?',
   /* store and col must never change once the app is published. version: raise it with every release of this pack */
-  app:{id:'english-trainer',title:'مدرّبتك للإنجليزية',tagline:'Learn English',store:'en',col:'en_',shareFile:'english-lesson.jpg',repo:'ammarbadr1/english-trainer',site:'https://ammarbadr1.github.io/english-trainer/',version:3,
+  app:{id:'english-trainer',title:'مدرّبتك للإنجليزية',tagline:'Learn English',store:'en',col:'en_',shareFile:'english-lesson.jpg',repo:'ammarbadr1/english-trainer',site:'https://ammarbadr1.github.io/english-trainer/',version:4,
     index:{description:'مدرّب إنجليزية بواجهة عربية: دروس ومحادثة مكتوبة وصوتية، تصحيح الأخطاء، بطاقات مراجعة، وتدريب على النطق.',tag:'Speak English',writePlaceholder:'Write here in English …',graphPlaceholder:'bank, light, nice …',wordPlaceholder:'appointment',themeColor:'#ffcc00'}},
   /* exam: IELTS comes later; bridge and dictionary have no English data yet */
   has:{exam:false,bridge:false,alphabet:true,pronlab:true,stories:true,dictionary:false},
