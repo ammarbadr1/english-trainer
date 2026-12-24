@@ -18,7 +18,7 @@ const EN=[[' (like DTZ)',''],[', or DTZ exam practice',''],[', or the DTZ exam',
 const LANG=Object.assign(window.LANG,{
   code:'en',bcp:'en-US',voiceRe:/^en/i,name:'English',greeting:'Hello! How are you today?',
   /* store and col must never change once the app is published. version: raise it with every release of this pack */
-  app:{id:'english-trainer',title:'مدرّبتك للإنجليزية',tagline:'Learn English',store:'en',col:'en_',shareFile:'english-lesson.jpg',repo:'ammarbadr1/english-trainer',site:'https://ammarbadr1.github.io/english-trainer/',version:2,
+  app:{id:'english-trainer',title:'مدرّبتك للإنجليزية',tagline:'Learn English',store:'en',col:'en_',shareFile:'english-lesson.jpg',repo:'ammarbadr1/english-trainer',site:'https://ammarbadr1.github.io/english-trainer/',version:3,
     index:{description:'مدرّب إنجليزية بواجهة عربية: دروس ومحادثة مكتوبة وصوتية، تصحيح الأخطاء، بطاقات مراجعة، وتدريب على النطق.',tag:'Speak English',writePlaceholder:'Write here in English …',graphPlaceholder:'bank, light, nice …',wordPlaceholder:'appointment',themeColor:'#ffcc00'}},
   /* exam: IELTS comes later; bridge and dictionary have no English data yet */
   has:{exam:false,bridge:false,alphabet:true,pronlab:true,stories:true,dictionary:false},
@@ -32,6 +32,9 @@ const LANG=Object.assign(window.LANG,{
   needOf:{chat:'Speaking',listen:'Listening',read:'Reading',write:'Writing'},
   infinitiveGuesses:w=>[w.replace(/ies$/,'y'),w.replace(/(ing|ed|es|s)$/,''),w.replace(/(ing|ed)$/,'e'),w.replace(/([bdgmnprt])\1(ing|ed)$/,'$1')]
 });
+
+/* phone keyboards write a curly apostrophe: I’ve is the same answer as I've */
+LANG.norm=s=>s.replace(/[’‘`´]/g,"'");
 
 /* ---------- word forms in texts ---------- */
 LANG.heur=function(lemma){

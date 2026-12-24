@@ -8,6 +8,8 @@ English twin of `ammarbadr1/deutsch-trainer`. This repository holds the English 
   deutsch-trainer and reaches both apps. Only English content and settings are changed here. Read `docs/engine.md` there.
 - `pack/lang.js`: settings, syllabus, topics, sounds. `pack/prompts.js`: texts for Gemini. `course-<level>.js`: lessons.
   `bank-<level>.js`: practice texts. `placement-bank.js`, `pron-bank.js`: level test, pronunciation sentences.
+- `grammar-map.js`, `grammar-kit.js`, `grammar-<level>.js`: lessons of the Grammar Learning Engine (`docs/grammar-engine.md` there).
+  Units without one keep their old grammar cards. First lesson: b1-1.
 - «de» in a field name (`title_de`, `q_de`) means «the language taught»: here it holds English.
 - **Content**: written for English, never translated from the German course. American English; British forms only as a
   short note. Follow `docs/course-guide.md` in deutsch-trainer. Comprehension questions in English, explanations in Arabic.
@@ -21,6 +23,7 @@ With deutsch-trainer cloned next to this folder:
 
     node ../deutsch-trainer/tools/check-engine.mjs .
     node ../deutsch-trainer/tools/check-course.mjs .
+    node ../deutsch-trainer/tools/check-grammar.mjs .
     node ../deutsch-trainer/tools/build-app.mjs . /tmp/site     # the folder must be empty
     (cd /tmp/site && python3 -m http.server)
 
